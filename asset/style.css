@@ -1,0 +1,137 @@
+:root {
+    --warna-primer: #ff69b4;
+    --warna-sekunder: #ffe4e1;
+    --warna-buruk-1: #00ff00;
+    --warna-buruk-2: #ff00ff; 
+    --warna-teks-gelap: #4b0082;
+}
+
+/* Reset Dasar */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* -------------------- B. TEMA RAPI (DEFAULT) -------------------- */
+.rapi-mode {
+    background-color: var(--warna-sekunder); 
+    color: var(--warna-teks-gelap); 
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.rapi-mode header {
+    background-color: var(--warna-primer); 
+    color: white; 
+    padding: 15px;
+    text-align: center;
+}
+.rapi-mode main h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.rapi-mode main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: pink; 
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.rapi-mode .judul {
+    cursor: pointer; 
+    color: var(--warna-primer);
+    margin-top: 15px;
+    text-decoration: underline;
+}
+
+/* Styling Tombol */
+button {
+    padding: 10px 15px;
+    background-color: var(--warna-primer);
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+    margin-right: 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #e84d9f;
+}
+
+
+/* -------------------- C. TEMA BERANTAKAN -------------------- */
+.berantakan-mode {
+    background-color: var(--warna-buruk-1);
+    color: var(--warna-buruk-2);
+    font-family: 'Comic Sans MS', sans-serif; 
+    line-height: 2.5; 
+}
+
+.berantakan-mode header {
+    background-color: var(--warna-buruk-2);
+    color: var(--warna-buruk-1); 
+    padding: 20px;
+    border-style: dashed;
+    text-align: right;
+}
+
+.berantakan-mode main {
+    max-width: 100%;
+    margin: 0;
+    padding: 10px;
+    background-color: rgb(173, 241, 170); 
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.berantakan-mode .judul {
+    cursor: default;
+    color: var(--warna-buruk-1);
+    background-color: var(--warna-buruk-2);
+    padding: 5px;
+    border: 5px solid red;
+    display: inline-block;
+}
+
+/* -------------------- D. GALERI GAMBAR RWD-------------------- */
+
+.grid-container {
+    display: grid;
+    gap: 15px;
+    padding: 10px 0;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 5px;
+}
+
+/* RWD 1: Mobile (≤ 600px): 1 Kolom */
+@media only screen and (max-width: 600px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* RWD 2: Tablet (600px - 992px): 2 Kolom */
+@media only screen and (min-width: 601px) and (max-width: 992px) {
+    .grid-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* RWD 3: Desktop (≥ 992px): 3 Kolom */
+@media only screen and (min-width: 993px) {
+    .grid-container {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
